@@ -1,6 +1,6 @@
 # voidhyr.github.io — Personal Portfolio
 
-> Aspiring Software Engineer interested in data systems, AI, and independent research.
+> Aspiring Software Engineer interested in simulation, algorithms, and efficient computing.
 > Exploring the Void — From Curiosity to Creation.
 
 **[Enter the Void → Personal Site](https://voidhyr.github.io/Personal-Website/)**
@@ -13,9 +13,10 @@ Personal portfolio site for **Dani Sam (voidhyr)**, an aspiring software enginee
 who enjoys building useful software and understanding how systems work.
 The site brings together projects, writing, skills, and contact information.
 
-My current work includes Python tools, SQL-based projects, and data pipelines.
-I’m learning software development and exploring data systems, AI models,
-security, and Linux through small experiments and independent research.
+My current work is small projects where I build an idea, test it, and measure
+how it performs. I’m learning software development and exploring simulation,
+algorithms, efficient computing, and Linux through small experiments and
+independent research.
 
 ---
 
@@ -80,7 +81,7 @@ python3 -m http.server 8000
 
 | Version | Description |
 |---|---|
-| Unreleased | Update README introduction to reflect software engineering, data systems, and independent research interests |
+| Unreleased | Update README and site content to a general form focused on simulation, algorithms, and efficient computing |
 | v1.6.0 | Rebrand — data engineering focus |
 | v1.5.0 | Rebrand — DevOps and automation engineering focus |
 | v1.4.0 | Migrated to Bootstrap 5.3.8 CDN, extracted custom.css, removed vendor folder |
